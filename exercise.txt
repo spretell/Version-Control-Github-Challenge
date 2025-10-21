@@ -1,0 +1,12 @@
+1. The git terminal is a computer program that lets a person access files 
+or type in commands to run. It can be found in VS Code by pressing the "view" open 
+and then after clicking on "terminal." The terminal accesses git and lets
+codes be pushed into the actual github website, meaning it uploads your code files
+for you in an easier way. 
+
+2. Git is the actual program that allows pushing, saved changes on files, and commands. 
+Github is the actual website that contains the files pushed through Git. 
+
+3. To fork a repository, or copy another person's github repository, you first have to 
+open up the wanted repository page, click on the fork option, and after click on your account
+to view your own personal copy of the repository.
